@@ -1,0 +1,15 @@
+package com.example.joblisting.repository;
+
+import com.example.joblisting.model.Post;
+
+import java.util.List;
+
+@GetMapping("/posts/{text}")
+public List<Post> search(@PathVariable String text) {
+    if (text == null || text.trim().length() < 3) {
+        return List.of();
+    }
+    return srepo.findByText(text);
+}
+
+

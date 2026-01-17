@@ -1,0 +1,6 @@
+spring.data.mongodb.uri=mongodb+srv://nikhilsingh1710_db_user:<db_password>@joblisting.8jaxrx5.mongodb.net/?appName=Joblisting
+spring.datasource.url=jdbc:mysql://localhost:3306/job_portal
+spring.datasource.username=root
+spring.datasource.password=root
+server.port=8081
+spring.jpa.hibernate.ddl-auto=update

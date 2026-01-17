@@ -1,0 +1,5 @@
+package com.example.joblisting.controller;
+
+public class ApplicationController {
+
+}

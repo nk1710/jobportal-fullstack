@@ -1,0 +1,13 @@
+package com.example.joblisting.repository;
+
+import com.example.joblisting.model.Post;
+
+import java.util.List;
+
+public List<Post> findByText(String text) {
+    if (text == null || text.trim().length() < 3) {
+        return List.of();
+    }
+    return repo.findByProfileContainingIgnoreCase(text);
+}
+
